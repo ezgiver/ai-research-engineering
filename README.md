@@ -8,19 +8,16 @@ Initial development. The first milestone compares a random policy with tabular Q
 
 ## Getting started
 
-Requires Python 3.11 or newer.
+Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
 git clone https://github.com/ezgiver/ai-research-engineering.git
 cd ai-research-engineering
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -e ".[dev]"
+uv sync
+uv run pytest
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate`.
-
-Implementation, test and experiment commands will be documented as they become available.
+Project configuration and tests are part of the first challenge. Once the lockfile is committed, use `uv sync --locked` for reproducible installations.
 
 ## Repository layout
 
